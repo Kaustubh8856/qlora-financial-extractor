@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+
+# Results, trained models and downloaded tools
+output/
+llama.cpp/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Private files, keys and tokens
+.env
+.env.*
+*.key
+*.pem
